@@ -1,0 +1,505 @@
+\documentclass[11pt]{amsart}
+\usepackage[hmargin=1.15in,vmargin=1.06in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,amsmath}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=green!35!black,urlcolor=blue!55!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\mfr}{\mathfrak m}
+\title[Grauert contractions and the first effective power]{Grauert contractions with a very ample first effective power}
+\author[Zhijian Chen]{Zhijian Chen}
+\address{Institute of Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing 100190, China}
+\email{chenzhijian@amss.ac.cn}
+\hypersetup{pdfauthor={Zhijian Chen}}
+\date{}
+\subjclass[2020]{Primary 32S45. Secondary 14C20, 14H50, 32C45}
+\keywords{Grauert contraction, blow-up, theta characteristic, plane curve, section ring}
+\begin{document}
+\begin{abstract}
+We answer a question of Deng, Li, Liu and Zhou about the ordinary blow-up of a Grauert contraction. Every smooth plane curve of even degree $d\ge6$ carries an ample line bundle $A$ whose square embeds the curve and whose odd powers have no sections below degree $d-1$. The ordinary blow-up of the contracted vertex has transverse equation $v^2=u^{d-3}$ along its exceptional curve. On a general plane curve of even degree $d\ge8$, the cube of every square root of the hyperplane bundle has no sections.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $A$ be an ample line bundle on a smooth connected projective curve $C$
+over $\C$. We write $A^j$ for its $j$th tensor power and
+$T=\Tot(A^{-1})$ for the total space of the dual bundle. The zero section has normal
+bundle $A^{-1}$, so its self-intersection is $-\deg A<0$. Grauert's
+contraction criterion for curves on a smooth surface
+\cite[p.~367]{Grauert} gives a proper holomorphic map
+\[
+  \pi:T\longrightarrow Z
+\]
+which collapses the zero section to a point $o$, is biholomorphic off the zero
+section, and satisfies $\pi_*\OO_T=\OO_Z$. There is a second modification
+over the same pointed surface $(Z,o)$, namely the blow-up
+$b:\Bl_{\mfr_o}Z\to Z$ of the maximal ideal of $o$. The question is
+whether there is an isomorphism $T\simeq\Bl_{\mfr_o}Z$ over $Z$.
+
+In their work on equivalence of embeddings, Morrow and Rossi studied
+when an exceptional divisor arises from a point blow-up
+\cite[Theorem~5.6]{MR}. Deng, Li, Liu and Zhou observed that, applied
+to the zero section of a negative line bundle, the earlier statement
+would require $A$ itself to be very ample \cite[\S1]{DLLZ}. Their
+criterion involves instead the initial order
+\[
+  k_0(A)=\min\{k\ge1:H^0(C,A^k)\ne0\}.
+\]
+For a negative line bundle with dual $A$ over any reduced connected
+compact complex space, they proved that the contraction is the ordinary
+blow-up exactly when $A^{k_0(A)}$ is very ample and $A^{k_0(A)+1}$ is
+globally generated \cite[Theorem~1.1]{DLLZ}. Thus the sections in the
+first degree must embed the base, and those in the next degree must
+have no common zero. In their genus-three example the curve is
+nonhyperelliptic and $A$ is an ineffective theta characteristic, that
+is, $A^2=K_C$ and $H^0(C,A)=0$. Here $K_C$ embeds $C$ and
+$\deg A^3=6=2g(C)$, so $A^3$ is globally generated. The contraction
+is the point blow-up even though $k_0(A)=2$ \cite[\S3]{DLLZ}.
+
+Immediately after their theorem, the authors ask if global generation
+of $A^{k_0(A)+1}$ follows from very ampleness of $A^{k_0(A)}$.
+For $k_0(A)=1$ it does, since tensor powers of a globally
+generated bundle are globally generated. We give examples with
+$k_0(A)=2$ where the complete linear system $|A^3|$ is empty.
+
+\begin{theorem}\label{thm:main}
+Let $C\subset\PP^2$ be a smooth complex plane curve of even degree
+$d\ge6$, and let $H=\OO_C(1)$. There is a line bundle $A$ on $C$ with
+$A^2\simeq H$ such that
+\begin{equation}\label{eq:gap}
+  H^0(C,A^j)=0 \qquad (1\le j\le d-3,\ j\ \text{odd}).
+\end{equation}
+The first effective odd power $A^{d-1}$ is globally generated, with
+$h^0(C,A^{d-1})=d$.
+For this choice of $A$, the blow-up $B=\Bl_o Z$ has normalization
+$\Tot(A^{-1})$. Its reduced exceptional curve is $C$, and at every
+point of this curve $B$ is analytically isomorphic to the product of
+a smooth curve germ and the plane curve germ $v^2=u^{d-3}$.
+\end{theorem}
+
+In particular $k_0(A)=2$, $A^2$ is very ample and $A^3$ has no
+sections. This gives a negative answer to the question in \cite{DLLZ}.
+For $d=6$ one can take $A=\theta\otimes H^{-1}$, where $\theta$ is
+an ineffective theta characteristic on the sextic. Adjunction gives
+$\theta^2=H^3$, so $A^2=H$ and $A^3=\theta$. The first positive
+even and odd degrees in the section ring are two and five. In a
+blow-up chart, a degree-two section gives the transverse coordinate
+$t^2$. Dividing a degree-five section by it gives $t^3$ up to a
+nonvanishing factor. These are the coordinates of the ordinary cusp.
+
+On a general plane curve the failure of global generation holds for
+every square root of $H$.
+Here \emph{general} means outside a proper Zariski closed subset of the
+open parameter space of smooth plane curves of degree $d$.
+
+\begin{theorem}\label{thm:general}
+Let $C$ be a general smooth plane curve of even degree $d\ge6$.
+For every square root $A$ of $H$, one has $k_0(A)=2$ and
+\[
+ H^0(C,A^j)=0\qquad (1\le j\le d-5,\ j\ \text{odd}).
+\]
+The space $H^0(C,A^{d-3})$ has dimension zero or one, according to
+the parity of the theta characteristic $A^{d-3}$. In both cases
+$A^{d-1}$ is globally generated and $h^0(C,A^{d-1})=d$.
+Consequently $A^3$ fails to be globally generated for every such $A$.
+For $d\ge8$ all the cubes have no sections. For $d=6$ a cube with a
+section has a nonempty base divisor.
+\end{theorem}
+
+On a general sextic both possibilities occur. An ineffective cube
+gives the cusp along the whole exceptional curve of
+Theorem~\ref{thm:main}. If the cube has a section, its zero divisor
+has degree nine. We shall see that the blow-up is nonnormal precisely
+on the support of this divisor.
+
+\section{Odd powers on plane curves}\label{sec:powers}
+
+A theta characteristic is a line bundle $\theta$ with
+$\theta^2\simeq K_C$. Its parity is the parity of $h^0(C,\theta)$.
+Atiyah and Mumford proved that this parity is locally constant in smooth
+families of curves with a theta characteristic \cite{Atiyah,Mumford}.
+Fix an even integer $d\ge6$ throughout. Adjunction gives $K_C=H^{d-3}$.
+If $A^2\simeq H$, then $(A^{d-3})^2\simeq K_C$. Conversely, given
+$\theta$, the square of $\theta\otimes H^{-(d-4)/2}$ is
+$H^{d-3}\otimes H^{-(d-4)}=H$. The assignments
+\begin{equation}\label{eq:bijection}
+ A\longmapsto A^{d-3}= A\otimes H^{(d-4)/2},\qquad
+ \theta\longmapsto \theta\otimes H^{-(d-4)/2}
+\end{equation}
+are therefore inverse bijections between the square roots of $H$
+and the theta characteristics of $C$. Every such $A$ has degree
+$d/2>0$.
+
+\begin{lemma}\label{lem:powers}
+Suppose $\theta=A^{d-3}$ has $h^0(C,\theta)\le1$. Then
+$H^0(C,A^j)=0$ for every positive odd $j\le d-5$, and
+$\theta\otimes H=A^{d-1}$ is globally generated with
+$h^0(C,\theta\otimes H)=d$.
+\end{lemma}
+\begin{proof}
+Write $A^j=\theta\otimes H^{-q}$, with $q=(d-3-j)/2\ge1$.
+Any nonzero section would give an injection
+\[
+ H^0(C,H^q)\ \lhook\joinrel\longrightarrow\ H^0(C,\theta)
+\]
+by multiplication, since a section vanishing on the open set where the
+multiplier is nonzero vanishes on $C$. Restriction identifies
+$H^0(C,H)$ with the three-dimensional space of plane linear forms by
+the sequence for a plane curve and $H^1(\PP^2,\OO_{\PP^2}(1-d))=0$.
+Multiplication by a nonzero section of $H^{q-1}$ then gives
+$h^0(C,H^q)\ge3$, contradicting $h^0(C,\theta)\le1$.
+
+For $p\in C$ the two-dimensional space $H^0(C,H(-p))$ consists
+of the linear forms through $p$. Multiplication by a nonzero
+section of $\theta\otimes H^{-1}(p)$ would embed this space in
+$H^0(C,\theta)$. Serre duality therefore gives
+\[
+ H^1(C,\theta\otimes H(-p))^*
+     = H^0(C,\theta\otimes H^{-1}(p))=0 .
+\]
+Put $M=\theta\otimes H$. In the sequence
+\[
+ H^0(C,M)\longrightarrow M|_p\longrightarrow H^1(C,M(-p))
+ \longrightarrow H^1(C,M)\longrightarrow0
+\]
+the third term vanishes. Thus evaluation at each $p$ is surjective,
+so $M$ is globally generated. The last term vanishes as well.
+Riemann--Roch gives
+\[
+ h^0(C,M)=\deg\theta+\deg H+1-g(C)=d .
+\]
+\end{proof}
+
+\begin{proof}[Proof of the assertions on powers]
+Let $g=g(C)$, choose $D$ of degree $g-1$, and put
+$J(C)=\operatorname{Pic}^0(C)$. Since $J(C)$ is a complex torus,
+$K_C\otimes\OO_C(-2D)$ has a square root $\beta\in J(C)$.
+Thus $\theta_0=\OO_C(D)\otimes\beta$ is a theta characteristic, and
+the others are obtained by twisting $\theta_0$ by two-torsion. Under
+$J(C)\simeq\operatorname{Pic}^{g-1}(C)$, $\alpha\mapsto
+\theta_0\otimes\alpha$, the theta divisor consists exactly of the
+classes with a nonzero section. This divisor is symmetric since
+Riemann--Roch and Serre duality give $h^0(\theta_0\otimes\alpha)=
+h^0(\theta_0\otimes\alpha^{-1})$. We use the classical fact that
+the theta divisor of a principally polarized abelian variety cannot
+contain its entire two-torsion subgroup \cite[Remark~4.4]{Beauville}.
+Here is one proof of this fact. Write $J=J(C)$, $L=\OO_J(\Theta)$ for
+the symmetric theta divisor just obtained, and $q=[2]:J\to J$. The
+characters of the deck group split $q_*\OO_J$ as the direct sum of
+the two-torsion line bundles $\gamma$ on $J$. Indeed their tensor
+products correspond to products of characters. A nonzero section of
+a nontrivial character line would give a nonconstant holomorphic
+function on the compact covering torus. The $2^{2g}$
+character lines are therefore distinct and exhaust
+$\operatorname{Pic}^0(J)[2]$. The
+principal polarization identifies these $\gamma$ with
+$t_x^*L\otimes L^{-1}$ for $x\in J[2]$, where $t_x$ is translation
+by $x$. If every such $x$ belonged to $\Theta$, the unique section
+up to scale of each $L\otimes\gamma\simeq t_x^*L$ would vanish at
+$0$. By the projection formula all sections of $q^*L$ would then
+vanish over $0$. But $q^*L\simeq L^4$ since $L$ is symmetric, and
+$L^2$ is globally generated. For any $p\in J$, choose $x$ with
+$p+x,p-x\notin\Theta$. The product of the two translated theta
+sections is nonzero at $p$ and belongs to $H^0(J,L^2)$ by the
+theorem of the square. This gives the contradiction.
+
+Choosing $\alpha\in J(C)[2]$ outside $\Theta$ gives an
+ineffective $\theta=\theta_0\otimes\alpha$. Use this $\theta$ in
+\eqref{eq:bijection} and apply Lemma~\ref{lem:powers}. This proves
+the assertions about $A$ in Theorem~\ref{thm:main}. The bound
+$d-1$ for the first effective odd power is sharp on each fixed
+curve. Indeed adjunction gives $g(C)-1=d(d-3)/2$, so for every square
+root $A'$ one has
+\[
+ \chi(C,(A')^{d-1})=\frac{d(d-1)}{2}-\frac{d(d-3)}{2}=d>0.
+\]
+
+For Theorem~\ref{thm:general} let $\mathcal C\to P_d$ be the
+universal curve over the open set of smooth plane equations of degree
+$d$ up to scalar. Write $\operatorname{Pic}^j$ for its relative
+Picard variety in degree $j$. The relative canonical bundle defines
+a section of $\operatorname{Pic}^{2g-2}\to P_d$. Pulling back the
+squaring map $\operatorname{Pic}^{g-1}\to\operatorname{Pic}^{2g-2}$
+along that section gives a cover $\eta:S_d\to P_d$ whose fiber over
+$C$ is the set of isomorphism classes of its theta characteristics.
+Locally for the \'etale topology the squaring map is multiplication
+by two on the relative Jacobian, up to translation. In characteristic
+zero this map is finite \'etale of degree $2^{2g}$, so $\eta$ has
+the same properties.
+For even $d$ the even and odd theta characteristics form the two
+irreducible components of $S_d$ by Beauville's monodromy calculation
+\cite[Proposition~3]{Mono}. On the even component a general point has
+$h^0(\theta)=0$, and on the odd component it has $h^0(\theta)=1$
+\cite[\S4, preceding Corollary~4.3]{Beauville}. The locus
+$W=\{(C,\theta):h^0(C,\theta)\ge2\}$ is closed by semicontinuity.
+One can apply semicontinuity on \'etale neighborhoods where the
+relative Picard class is represented by a line bundle on the family.
+Thus no global choice of a universal theta characteristic is needed.
+Neither component is contained in $W$, so $\dim W<\dim P_d$.
+Since $\eta$ is finite, $\eta(W)$ is a
+proper closed subset of $P_d$. All theta characteristics on every
+$C\in P_d\setminus\eta(W)$ therefore satisfy Lemma~\ref{lem:powers}.
+For $d=6$, a
+one-dimensional $H^0(C,A^3)$ has base divisor of degree
+$\deg A^3=9$. This proves Theorem~\ref{thm:general}.
+\end{proof}
+
+\section{The ordinary blow-up and its normalization}\label{sec:blowup}
+
+Write $R=\bigoplus_{n\ge0}H^0(C,A^n)$ for the full section ring. For
+$s\in H^0(C,A^n)$ its evaluation on the total space $T$ is
+\[
+ \widehat{s}(p,\xi)=\langle s(p),\xi^{\otimes n}\rangle,\qquad
+                 \xi\in A^{-1}_p.
+\]
+In a local frame $e$ of $A$, write $s=a(z)e^n$ and $\xi=te^*$, so
+$\widehat{s}=a(z)t^n$. The ring $R$ is finitely generated since $A$
+is ample. For homogeneous generators $s_0,\ldots,s_N$ of positive
+degree the functions $\widehat{s_j}$ give an algebraic morphism
+\[
+ \pi_R:T\longrightarrow Z_R=\operatorname{Spec}R\subset\C^{N+1}.
+\]
+The vertex $o$ corresponds to the ideal $R_+=\bigoplus_{n>0}R_n$.
+Each coordinate $y_j$ on $Z_R$ pulls back to $\widehat{s_j}$. In
+particular, the $y_j$ generate the analytic maximal ideal at $o$,
+since they are the restrictions of the coordinate functions in
+$\OO_{\C^{N+1},0}$.
+
+This is the section-ring realization of the Grauert contraction
+\cite[Lemma~2.2]{DLLZ}. We verify it here for the bundles in
+Lemma~\ref{lem:powers}. The even-degree subring of $R$ is the
+homogeneous coordinate ring of the plane curve, since homogeneous
+polynomials restrict onto $H^0(C,H^m)$ for every $m\ge0$. Its
+spectrum is the affine cone $Z_H\subset\C^3$ over $C$. The
+composite $T\to Z_R\to Z_H$ factors as
+\[
+ \Tot(A^{-1})\ \xrightarrow{\ \xi\mapsto \xi^{\otimes2}\ }\
+ \Tot(H^{-1})\ \longrightarrow\ Z_H .
+\]
+The first morphism is finite. The second is projection from the
+closed incidence variety $\{(p,w)\in C\times\C^3:w\in\ell_p\}$,
+where $\ell_p\subset\C^3$ is the line represented by $p\in\PP^2$.
+It is proper since $C$ is projective. Hence $\pi_R$ is proper as
+well. Indeed its graph is closed in $T\times_{Z_H}Z_R$, and the
+projection of this fiber product to $Z_R$ is proper by base change.
+The image is dense since $R$ maps injectively to the ring of regular
+functions on $T$. Properness gives surjectivity.
+
+To see the inverse off $o$, choose $x_0\in H^0(C,H)$ nonzero at
+$p$ and complete it to a basis $x_0,x_1,x_2$. Where
+$\widehat{x_0}\ne0$, the ratios $\widehat{x_i}/\widehat{x_0}$
+recover the point of the embedded curve. In a local frame $e$ with
+$e^2=x_0$, choose a section $s=b(z)e^{d-1}$ of $A^{d-1}$ with
+$b(p)\ne0$ by Lemma~\ref{lem:powers}. After shrinking around $p$,
+$\widehat{s}/(b(z)\widehat{x_0}^{(d-2)/2})$ recovers $t$. These
+local inverses cover the complement of the zero section, which is
+the whole inverse image of $Z_R\setminus\{o\}$.
+
+Finally $Z_R$ is normal. Algebraically, the projection $T\to C$
+is affine with direct image algebra $\bigoplus_{n\ge0}A^n$.
+Thus the ring of algebraic regular functions on $T$ is $R$.
+A rational function in $\operatorname{Frac}R$ integral over $R$
+belongs to every local ring of the smooth algebraic surface $T$,
+hence to $R$. Thus $R$ is integrally closed. The analytification
+$Z_R^{\rm an}$ is normal as well. On this surface holomorphic
+functions extend across the point $o$. Applying this extension to
+the isomorphism off the zero section gives
+$(\pi_R^{\rm an})_*\OO_T=\OO_{Z_R^{\rm an}}$. We may therefore
+identify $Z$ with $Z_R^{\rm an}$.
+
+The ordinary blow-up $b:B\to Z$ is the relative projective spectrum
+of the Rees algebra $\bigoplus_{j\ge0}\mfr_o^j$, with $\mfr_o$ here
+denoting the ideal sheaf of the point. It is the closure in
+$Z\times\PP^N$ of the graph of $y\mapsto[y_0:\cdots:y_N]$ off $o$.
+Indeed on the chart associated to $y_i$ the algebraic coordinate
+ring is $R[y_0/y_i,\ldots,y_N/y_i]\subset\operatorname{Frac}R$.
+These are the rings of the graph closure and are reduced. On
+analytification the local rings consist of convergent series in the
+ambient chart coordinates modulo the local defining ideal. We use
+this description with a section of degree two as denominator.
+
+\begin{proposition}\label{prop:local}
+Let $A^2=H$ and $h^0(C,\theta)\le1$, where $\theta=A^{d-3}$.
+The contraction factors through the normalization
+$\nu:T\longrightarrow B=\Bl_o Z$. Under $\nu$ the zero section
+maps isomorphically onto the reduced exceptional curve. At its
+point corresponding to $p\in C$, the local analytic ring of $B$,
+pulled back to $T$, is
+\begin{equation}\label{eq:ring}
+  \C\{z,t^2,\ f(z)t^{d-5},\ t^{d-3}\}\ \subset\ \C\{z,t\}.
+\end{equation}
+Here $z$ is a coordinate centered at $p$. If $\theta$ is
+ineffective, $f=0$. Otherwise $f$ is the coefficient of a generator
+of $H^0(C,\theta)$ in a local frame. Braces on the left denote the
+subalgebra of convergent power series in the indicated germs.
+\end{proposition}
+
+\begin{proof}
+Choose a basis $x_0,x_1,x_2$ of $H^0(C,H)$ among the section-ring
+generators. Include bases of $H^0(C,A^{d-1})$ and $H^0(C,A^{d-3})$
+and complete the list using homogeneous generators of degree greater
+than two. Adding redundant generators does not change the blow-up of
+the ideal they generate.
+Lemma~\ref{lem:powers} gives $H^0(C,A)=0$, and $H$ is
+globally generated. Hence the extension of $\mfr_o$ to $T$ is the
+invertible ideal $\OO_T(-2C)$. Indeed all its generators vanish to
+order at least two on $C$, and locally one of the
+$\widehat{x}_i$ vanishes to order exactly two with a nonvanishing
+coefficient. Off $C$ the extended ideal is the unit ideal. The
+universal property of the blow-up gives a holomorphic map
+$\nu:T\to B$ satisfying $b\circ\nu=\pi$. To evaluate it on $C$,
+write the homogeneous coordinates of the graph in a local frame
+and cancel their common factor $t^2$. The three entries for the
+$x_i$ are their coefficients, and every remaining entry contains
+a positive power of $t$. Consequently $\nu|_C$ is the map
+\[
+ p\longmapsto [x_0(p):x_1(p):x_2(p):0:\cdots:0].
+\]
+Thus $\nu$ embeds $C$, and off $C$ it is an isomorphism. For a
+compact $K\subset B$, $\nu^{-1}(K)$ is closed in the compact set
+$\pi^{-1}(b(K))$, so $\nu$ is proper. Its image is therefore closed
+and contains the dense complement of the exceptional fiber. Every
+fiber of the resulting surjection has one point, by the embedding on
+$C$ and the isomorphism off $C$. A proper holomorphic map with finite
+fibers is finite. Since $T$ is smooth, this finite birational map
+identifies it with the normalization of $B$. In particular the
+pullback $\OO_{B,\nu(p)}\to\OO_{T,p}$ is injective. Concretely $\nu$
+is a proper continuous bijection, hence a homeomorphism, and a
+germ whose pullback vanishes is zero since $B$ is reduced.
+
+Renumber the $x_i$ so that $x_0(p)\ne0$. On a small disc about $p$,
+the coefficient of $x_0$ in the square of any frame of $A$ is
+a holomorphic unit and has a square root. We can therefore choose a
+frame $e$ of $A$ satisfying $e^2=x_0$. In the corresponding fiber
+coordinate $t$ the chart functions pull back as
+\[
+     \widehat{x}_0=t^2,\qquad
+     \frac{\widehat{s}}{\widehat{x}_0}=a(z)t^{n-2}
+           \quad\text{if } s=a(z)e^n.
+\]
+The originals $\widehat{s}$ are recovered by multiplying each ratio
+by $\widehat{x}_0$. Thus the pullback of the local ring of $B$ is
+generated as a convergent power series algebra by $t^2$ and the
+displayed ratios, with their values centered at $\nu(p)$. The two ratios
+$x_1/x_0,x_2/x_0$ give the affine plane embedding of $C$ on this
+disc. One may take a linear combination of these ratios, translated
+to vanish at $p$, as a local parameter $z$. Thus every convergent
+germ in $z$ belongs to the pullback ring.
+
+Since $A^{d-1}$ is globally generated, one of the basis sections
+chosen above is nonzero at $p$. Its
+ratio with $\widehat{x}_0$ has the form $b(z)t^{d-3}$ with
+$b(0)\ne0$. Since $1/b(z)$ is already in the ring, this gives
+$t^{d-3}$. When $\theta$ has a section, the ratio for its generator gives
+$f(z)t^{d-5}$. Conversely a section of even degree $n\ge2$ gives a
+ratio $a(z)t^{n-2}$ with even exponent. A section of odd degree
+$n\ge d-1$ gives a ratio whose exponent is $d-3$ plus a
+nonnegative even integer. The only other possible odd degree is
+$d-3$, where all sections are multiples of the chosen one. Every
+chart coordinate therefore belongs to the subalgebra in
+\eqref{eq:ring}. Conversely each of the four displayed germs is a
+pullback, so the two convergent power series algebras agree.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+For the ineffective theta characteristic in the construction,
+\eqref{eq:ring} reduces to $\C\{z,t^2,t^{d-3}\}$. Put $q=d-3$,
+which is odd. The homomorphism
+\[
+   \C\{z,u,v\}/(v^2-u^q)\ \longrightarrow\ \C\{z,t\},
+   \qquad u\longmapsto t^2,\quad v\longmapsto t^q
+\]
+has this ring as its image. To see injectivity, use division by the
+monic polynomial $v^2-u^q$ to write each class in the form
+$a(z,u)+v b(z,u)$. If its pullback is zero, the even and odd
+parts in $t$ both vanish. Hence $a$ and $b$ vanish as series in
+$(z,u)$. The germ is therefore the asserted product. The
+scheme-theoretic fiber $b^{-1}(o)$ is defined by
+$\mfr_o\OO_B$. On this chart its ideal is generated
+by $u$, since every other $y_j$ is $u$ times a chart coordinate.
+Setting $u=0$ gives $\C\{z,v\}/(v^2)$, whose reduction is the
+curve with coordinate $z$. The pullback of its ideal to $T$ is
+$(t^2)$, as the calculation of $\mfr_o\OO_T$ also shows.
+Finally $t$ is integral since $t^2=u$, and
+$t=v/u^{(q-1)/2}$ belongs to the fraction field. No element of
+$\C\{z,t^2,t^q\}$ has a nonzero coefficient of $t$, since $q\ge3$.
+Thus the normalization is nontrivial at every point of $C$.
+\end{proof}
+
+For a general sextic and an odd theta characteristic, let $s$ span
+$H^0(C,A^3)$. At any point where $s\ne0$ the ring in
+\eqref{eq:ring} contains $t$ and hence equals $\C\{z,t\}$.
+At a zero of order $e$, its local ring
+is $\C\{z,t^2,z^e t,t^3\}$ since $f$ differs from $z^e$ by a unit.
+If $t$ belonged to this ring, setting $z=0$ would give
+$t\in\C\{t^2,t^3\}$. Yet $t=t^3/t^2$ lies in its fraction field
+and is integral over it. In this case the
+nonnormal points of the ordinary blow-up are exactly the points in
+the support of the base divisor of $A^3$.
+
+At such a zero the exceptional fiber also records the order $e$.
+Put $u=t^2$ and $S=\C\{z,u\}$. The even and odd parts of the
+chart ring are
+\[
+             S\ \oplus\ t(z^e,u)S .
+\]
+Indeed $z^e t$ and $t^3=ut$ generate its odd part over $S$, and
+every product of two odd generators is in $uS$. Modulo the
+exceptional ideal $(u)$ the odd part has square zero. As a
+$\C\{z\}$-module it is $(z^e,u)S/u(z^e,u)S$, with generators
+the classes of $z^e$ and $u$. The relations between these two
+generators over $S$ are generated by $(u,-z^e)$, since $u$ and
+$z^e$ have no common factor. It follows that the local algebra of
+the exceptional fiber is
+\[
+ \C\{z\}\ \oplus\
+ \left(\C\{z\}\oplus\C\{z\}/(z^e)\right),
+\]
+where the summand in parentheses is an ideal of square zero.
+The second term in that ideal is supported at the zero of $s$.
+
+\begin{thebibliography}{9}
+\bibitem{Atiyah}
+M.~F. Atiyah, \href{https://doi.org/10.24033/asens.1205}{\emph{Riemann
+surfaces and spin structures}}, Ann. Sci. \'Ecole Norm. Sup. (4)
+\textbf{4} (1971), 47--62.
+\bibitem{Mono}
+A.~Beauville, \href{https://doi.org/10.1007/BFb0076991}
+{\emph{Le groupe de monodromie des familles universelles
+d'hypersurfaces et d'intersections compl\`etes}}, in
+\emph{Complex analysis and algebraic geometry}, Lecture Notes in Math.
+\textbf{1194}, Springer, Berlin, 1986, 8--18.
+\bibitem{Beauville}
+A.~Beauville, \href{https://doi.org/10.1307/mmj/1030132707}{\emph{Determinantal hypersurfaces}},
+Michigan Math. J. \textbf{48} (2000), 39--64.
+\bibitem{DLLZ}
+F.~Deng, Y.~Li, Q.~Liu and X.~Zhou, \emph{Characterization of negative
+line bundles whose Grauert blow-down are quadratic transforms},
+preprint (2025), \href{https://arxiv.org/abs/2506.14264}{arXiv:2506.14264}.
+\bibitem{Grauert}
+H.~Grauert, \href{https://doi.org/10.1007/BF01441136}
+{\emph{\"Uber Modifikationen und exzeptionelle analytische Mengen}},
+Math. Ann. \textbf{146} (1962), 331--368.
+\bibitem{MR}
+J.~Morrow and H.~Rossi,
+\href{https://doi.org/10.1515/9781400881543-021}
+{\emph{Some general results on equivalence of embeddings}}, in
+\emph{Recent developments in several complex variables}
+(Princeton, 1979), Ann. of Math. Stud. \textbf{100}, Princeton Univ.
+Press, Princeton, NJ, 1981, 299--325.
+\bibitem{Mumford}
+D.~Mumford, \href{https://doi.org/10.24033/asens.1209}{\emph{Theta
+characteristics of an algebraic curve}}, Ann. Sci. \'Ecole Norm. Sup.
+(4) \textbf{4} (1971), 181--192.
+\end{thebibliography}
+\end{document}
